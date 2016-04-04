@@ -9,16 +9,23 @@ gedit src/utils/Pintos.pm
 gedit src/utils/pintos
 gedit src/utils/pintos-gdb`
 3. Ensure each of those file opened in your gedit window. This is to preserve them when we delete the Pintos you have.
+
 ## DO NOT CLOSE GEDIT OR THESE FILES ##
+
 ### Deleting your old Repo ###
 4. Open your file viewer and go to the directory just before the pintos home (ie You are able to click on pintos_anon or whatever you renamed it to from this directory).
 5. Delete the pintos home directory (default is pintos_anon)
+
 ### Cloning your new repo ###
+
 6. In a terminal go to the directory where you just were in file viewer
 7. Clone this repo:
 `git clone https://github.com/cjd2951/POS1.git`
+
 # Do this After cloning the new repo #
+
 ### POS1 is now the home directory for Pintos and will be assumed from here on ###
+
 8. In your gedit window where all of those files you opened are do the following
 * In Make.vars click file save as and save this in POS1/src/threads/ with the name Make.vars
 * In Makefile click file save as and save this in POS1/src/utils/ with the name Makefile
